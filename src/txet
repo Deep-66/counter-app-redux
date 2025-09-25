@@ -1,0 +1,23 @@
+REDUX
+
+1. it is a java script library for prectable and state management
+2. redux consist of 2 library 
+    -react toolkit
+    -react redux
+
+3. import Api in redux
+    configurestore(): used to create store in react store
+        steps to create redux store in react app
+                create a folder redux logic in src folder
+                inside redux folder create a js file for creating redux store
+        to provide the store to our application use "provider " component of react-redux library Provider components has "store" atttribute using it we can provide our store to 
+
+        createReducer() : used to create redecer where we can store updated store inside store
+        createAction(): used to create action where we can define logic to update state output of a action automatically return to its reducers 
+        createStlice(): used to combine action ad reducer in a single file
+            steps to gentrate  
+    Hooks are used in components 
+        useSelector()
+        useDispatch() used to execute an action from a compoennt hook will return a functionn that is capable of dispatcah as an argument when we call the function
+            action with argument : dispatch-function(action-name())
+            action without argument : dispatch-function(action-name(arg1,...))to access argument of action in slice reduce function it uses its second argument which is an object with 2 key payload and type. payload will give the argument from action dispatch by argument
